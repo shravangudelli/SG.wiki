@@ -6,6 +6,22 @@ Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=C:\Users\C0299479\Downlo
 Warning: use -cacerts option to access cacerts keystore
 Certificate was added to keystore
 
+JAVA_HOME
+C:\Users\C0299479\Downloads\Softwares\jdk-17.0.8
+JAVA_TOOL_OPTIONS
+-Djavax.net.ssl.trustStore=C:\Users\C0299479\Downloads\Softwares\jdk-17.0.8\lib\security\cacerts
+M2_HOME
+C:\Users\C0299479\Downloads\Softwares\apache-maven-3.8.8\bin
+MAVEN_HOME
+C:\Users\C0299479\Downloads\Softwares\apache-maven-3.8.8
+NODE_HOME
+C:\Users\C0299479\Downloads\Softwares\node-v14.21.3-win-x64
+Path - %JAVA_HOME%\bin
+%MAVEN_HOME%\bin etc.
+PGDATA 
+C:\Users\C0299479\Downloads\pgdata
+POSTGRESQL_HOME
+C:\Users\C0299479\Downloads\postgresql-15.3-1-windows-x64-binaries\pgsql
 
 
 SSH Key:
