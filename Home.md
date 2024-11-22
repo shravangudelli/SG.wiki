@@ -110,3 +110,5 @@ In your case, if you want to keep your local changes and switch to the `sb3` bra
 
 <skipTests>true</skipTests> in properties
 -Dmaven.test.skip=true
+
+clean install -Dmaven.test.skip=true
